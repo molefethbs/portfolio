@@ -1,7 +1,7 @@
 import React from "react";
 import Heading from "../Components/Heading";
 import Paragraph from "../Components/Paragraph";
-import { FaCode, FaChartBar  } from "react-icons/fa";
+import { FaCode, FaChartBar,FaDatabase  } from "react-icons/fa";
 import { CiLocationArrow1 } from "react-icons/ci";
 
 const Hstyle = "text-white font-bold text-3xl lg:text-5xl";
@@ -14,30 +14,12 @@ const Intro = React.forwardRef(function Intro(props, ref) {
       className="scroll-mt-28 flex flex-col w-full gap-8 md:gap-10 items-center md:items-start pt-16 md:pt-0"
     >
       <div>
-        <Heading FWord="SOFTWARE" LWord="DEVELOPER" />
+        <Heading FWord="SQL" LWord="DEVELOPER" />
       </div>
 
       <div className="md:pr-20 lg:pr-45 text-center md:text-left">
-        <Paragraph para="Passionate about building production-ready software that is scalable, secure, and reliable. Specialize in transforming complex ideas into high-quality systems with clean architecture, efficient performance, and seamless user experiences." />
+        <Paragraph para="I specialize in developing data-driven solutions, designing and optimizing databases, and transforming complex datasets into actionable business insights. With experience in SQL development, data migration, Python and Power BI, I focus on building reliable data solutions, improving data quality, and delivering meaningful analytics that support informed business decisions." />
       </div>
-
-      {/* Stats */}
-      {/* <div className="flex flex-wrap justify-center md:justify-start w-full gap-8 md:gap-20">
-        {[
-          { count: "3+", label: "YEARS OF EXPERIENCE" },
-          { count: "3+", label: "PROJECTS COMPLETED" },
-          { count: "3+", label: "CLIENTS WORLDWIDE" },
-        ].map((stat, i) => (
-          <div key={i} className="flex flex-col items-center md:items-start group">
-            <h1 className={`${Hstyle} group-hover:text-orange-500 transition-colors duration-300`}>
-              {stat.count}
-            </h1>
-            <div className="max-w-[100px] md:max-w-none">
-              <Paragraph para={stat.label} />
-            </div>
-          </div>
-        ))}
-      </div> */}
 
       {/* Skill cards */}
       {/* Stack Cards */}
@@ -53,14 +35,8 @@ const Intro = React.forwardRef(function Intro(props, ref) {
           <div className="relative z-10">
             <h3 className="text-gray-500 text-sm font-semibold tracking-widest uppercase mb-2">Development Stack</h3>
             <h1 className="text-white font-bold text-2xl leading-tight">
-              Python, C#, Java, <br /> JavaScript & React
+              Python, C#
             </h1>
-          </div>
-
-          <div className="flex justify-end relative z-10">
-            <button className="h-12 w-12 flex items-center justify-center border border-black/20 bg-white text-green-600 rounded-full hover:bg-green-400 hover:text-white hover:border-green-400 transition-all duration-300 shadow-lg group-hover:scale-110">
-              <CiLocationArrow1 size={24} />
-            </button>
           </div>
         </div>
         
@@ -78,11 +54,24 @@ const Intro = React.forwardRef(function Intro(props, ref) {
               SQL, Power BI, <br /> Tableau & Excel
             </h1>
           </div>
+        </div>
 
-          <div className="flex justify-end relative z-10">
-            <button className="h-12 w-12 flex items-center justify-center border border-white/20 bg-white text-orange-600 rounded-full hover:bg-orange-500 hover:text-white hover:border-orange-500 transition-all duration-300 shadow-lg group-hover:scale-110">
-              <CiLocationArrow1 size={24} />
-            </button>
+        {/* Data Engineering Card */}
+        <div className="group relative overflow-hidden h-72 w-full bg-[#1c1b19]/40 backdrop-blur-xl border border-white/[0.05] rounded-[2rem] p-10 flex flex-col justify-between transition-all duration-500 hover:border-sky-400/40 hover:bg-sky-400/[0.03] hover:shadow-[0_20px_40px_-15px_rgba(56,189,248,0.15)]">
+          <div className="absolute -right-8 -top-8 w-40 h-40 bg-sky-400/10 rounded-full blur-[60px] group-hover:bg-sky-400/20 transition-all duration-700 animate-float"></div>
+
+          <div className="p-4 bg-sky-400/10 rounded-2xl w-fit border border-sky-400/20 text-sky-400 group-hover:bg-sky-400 group-hover:text-black transition-all duration-500">
+            <FaDatabase size={32} />
+          </div>
+
+          <div className="relative z-10">
+            <h3 className="text-gray-500 text-sm font-semibold tracking-widest uppercase mb-2">
+              Data Engineering & Databases
+            </h3>
+
+            <h1 className="text-white font-bold text-2xl leading-tight">
+              PostgreSQL, SQL Server, ETL & Data Migration
+            </h1>
           </div>
         </div>
       </div>

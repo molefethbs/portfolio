@@ -8,14 +8,14 @@ function Navbar({
   isDocked,
   activeSection,
   onHomeClick,
-  // onProjectsClick,
+  onProjectsClick,
   onExperienceClick,
   onSkillsClick,
   onContactClick,
 }) {
   const navItems = [
     { icon: GoHome, label: "home", onClick: onHomeClick },
-    // { icon: GoFileSubmodule, label: "projects", onClick: onProjectsClick },
+    { icon: GoFileSubmodule, label: "projects", onClick: onProjectsClick },
     { icon: CgWorkAlt, label: "experience", onClick: onExperienceClick },
     { icon: GrTechnology, label: "skills", onClick: onSkillsClick },
     { icon: LuNotebookPen, label: "contact", onClick: onContactClick },

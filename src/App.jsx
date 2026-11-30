@@ -3,7 +3,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import Navbar from "./Components/Navbar";
 import Sidebar from "./Components/Sidebar";
 import Intro from "./Section/Intro";
-// import RecentProjects from "./Section/RecentProjects";
+import RecentProjects from "./Section/RecentProjects";
 import Experience from "./Section/Experience";
 import Skills from "./Section/Skills";
 import Contact from "./Section/Contact";
@@ -13,7 +13,7 @@ function App() {
   const [isNavDocked, setIsNavDocked] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
   const introRef = useRef(null);
-  // const projectsRef = useRef(null);
+  const projectsRef = useRef(null);
   const experienceRef = useRef(null);
   const skillsRef = useRef(null);
   const contactRef = useRef(null);
@@ -34,7 +34,7 @@ function App() {
   useEffect(() => {
     const sectionRefs = [
       introRef,
-      // projectsRef,
+      projectsRef,
       experienceRef,
       skillsRef,
       contactRef,
@@ -57,7 +57,7 @@ function App() {
             // Logic for Navbar active state
             const idMap = {
               "Intro": "home",
-              // "RecentProjects": "projects",
+              "RecentProjects": "projects",
               "Experience": "experience",
               "Skills": "skills",
               "Contact": "contact"
@@ -88,7 +88,7 @@ function App() {
           isDocked={isNavDocked}
           activeSection={activeSection}
           onHomeClick={() => scrollToSection(introRef)}
-          // onProjectsClick={() => scrollToSection(projectsRef)}
+          onProjectsClick={() => scrollToSection(projectsRef)}
           onExperienceClick={() => scrollToSection(experienceRef)}
           onSkillsClick={() => scrollToSection(skillsRef)}
           onContactClick={() => scrollToSection(contactRef)}
@@ -100,7 +100,7 @@ function App() {
         </div>
         <div className="flex flex-col gap-10 md:gap-20 max-w-[90%] m-auto ">
           <Intro ref={introRef} />
-          {/* <RecentProjects ref={projectsRef} /> */}
+          <RecentProjects ref={projectsRef} />
           <Experience ref={experienceRef} />
           <Skills ref={skillsRef} />
           <Contact ref={contactRef} />

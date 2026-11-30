@@ -4,8 +4,10 @@ import {
   FaBootstrap,
   FaHtml5,
   FaCss3Alt,
+  FaDatabase,
 } from "react-icons/fa";
-import { RiNextjsLine, RiTailwindCssFill } from "react-icons/ri";
+import { FaChartSimple } from "react-icons/fa6";
+import { RiNextjsLine, RiFunctions } from "react-icons/ri";
 import {
   SiFirebase,
   SiTypescript,
@@ -20,13 +22,13 @@ export const projects = [
   {
     id: 1,
     link: "",
-    pic: "staysafe.png",
-    heading: "Reloo, Find A Hostel",
-    discr: "A Hostel Booking System",
+    pic: "Zomato-Dashboard.png",
+    heading: "Zomato BI Project",
+    discr: "Interactive Power BI dashboard analysing restaurant ratings, pricing, cuisines, locations, and service adoption.",
     tags: [
-      { name: "Mongo", icon: <SiMongodb color="#47A248" /> },
-      { name: "Nextjs", icon: <RiNextjsLine color="#FFFFFF" /> },
-      { name: "Tailwind", icon: <RiTailwindCssFill color="#06B6D4" /> },
+      { name: "MSSQL", icon: <FaDatabase color="#47A248" /> },
+      { name: "DAX", icon: <RiFunctions color="#FFFFFF" /> },
+      { name: "POWER BI", icon: <FaChartSimple color="#06B6D4" /> },
     ],
   }
 ];

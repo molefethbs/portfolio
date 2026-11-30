@@ -43,8 +43,8 @@ function Sidebar() {
         {/* Bio */}
         <div className="lg:mt-2">
           <p className="font-medium leading-7 text-gray-500 text-center text-xl">
-            A <span className="text-white/80">Software Developer</span> who is
-            dedicated to creating efficient, modern, and impactful applications.
+            A <span className="text-white/80">SQL Developer</span> who is
+            passionate about Data Analytics, Business Intelligence, and building data-driven solutions that turn complex data into meaning business insights.
           </p>
         </div>
 

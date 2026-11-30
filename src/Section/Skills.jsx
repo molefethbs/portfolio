@@ -7,16 +7,20 @@ import { SiPostgresql } from "react-icons/si";
 import { IoLogoJavascript } from "react-icons/io";
 
 const skills = [
-  { logo: <FaPython />, title: "Python", disc: "Programming Languages", color: "#3776AB" },
-  { logo: <FaCode />, title: "C#", disc: "Programming Languages", color: "#68217A" },
-  { logo: <FaJava />, title: "JAVA", disc: "Programming Languages", color: "#F89820" },
-  { logo: <FaReact />, title: "React JS", disc: "FrontEnd Development", color: "#61DAFB" },
-  { logo: <IoLogoJavascript />, title: "JavaScript", disc: "Programming Languages", color: "#F7DF1E" },
-  { logo: <FaDatabase />, title: "MSSQL", disc: "Databases", color: "#CC2927" },
+  { logo: <FaDatabase />, title: "SQL Server", disc: "Databases", color: "#CC2927" },
   { logo: <SiPostgresql />, title: "PostgreSQL", disc: "Databases", color: "#336791" },
-  { logo: <FaChartSimple  />, title: "Power BI", disc: "Data Analytics", color: "#F24E1E" },
-  { logo: <FaChartSimple />, title: "Tableau", disc: "Data Analytics", color: "#0c7ee2" },
-  { logo: <FaGithub />, title: "Github", disc: "Version Control", color: "#E6EDF3" },
+  { logo: <FaChartSimple />, title: "Power BI", disc: "Business Intelligence", color: "#F2C811" },
+  { logo: <FaChartSimple />, title: "DAX", disc: "Data Modeling & Analytics", color: "#F2C811" },
+  { logo: <FaChartSimple />, title: "Power Query", disc: "Data Transformation", color: "#F2C811" },
+  { logo: <FaPython />, title: "Python", disc: "Data Analysis", color: "#3776AB" },
+  { logo: <FaDatabase />, title: "ETL", disc: "Data Integration", color: "#4479A1" },
+  { logo: <FaDatabase />, title: "Data Migration", disc: "Data Engineering", color: "#336791" },
+  { logo: <FaChartSimple />, title: "Data Analysis", disc: "Analytics & Insights", color: "#0c7ee2" },
+  { logo: <FaChartSimple />, title: "Data Modeling", disc: "Analytics & BI", color: "#0c7ee2" },
+  { logo: <FaDatabase />, title: "MySQL", disc: "Databases", color: "#4479A1" },
+  { logo: <FaCode />, title: "C#", disc: "Software Development", color: "#68217A" },
+  { logo: <FaGithub />, title: "Git & GitHub", disc: "Version Control", color: "#E6EDF3" },
+  { logo: <FaChartSimple />, title: "Excel", disc: "Data Analysis", color: "#217346" },
 ];
 
 const Skills = React.forwardRef(function Skills(props, ref) {
